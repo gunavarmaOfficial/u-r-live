@@ -38,17 +38,6 @@ export const Header: React.FC = () => {
               Video Chat
             </Link>
             <Link
-              to="/news"
-              className={`flex items-center gap-1.5 rounded-full px-3.5 py-1.5 text-xs font-bold transition ${
-                location.pathname === '/news'
-                  ? 'bg-red-500/10 text-red-500'
-                  : 'text-neutral-600 dark:text-neutral-300 hover:text-red-500 dark:hover:text-red-400'
-              }`}
-            >
-              <span className="flex h-1.5 w-1.5 rounded-full bg-red-500 animate-pulse" />
-              <span>Kerala News</span>
-            </Link>
-            <Link
               to="/safety"
               className={`rounded-full px-3.5 py-1.5 text-xs font-bold transition ${
                 location.pathname === '/safety'
